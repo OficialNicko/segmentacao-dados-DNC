@@ -54,3 +54,11 @@ Os rótulos numéricos dos clusters são arbitrários. A interpretação deve co
 
 Projeto original elaborado a partir de aprendizado em análise de dados e clusterização. O código e a documentação deste diretório foram reescritos para fins de portfólio; os materiais didáticos do curso não foram copiados.
 
+
+## Prévia do dashboard
+
+![Prévia do dashboard — dados fictícios](dashboard_preview.svg)
+
+[Abrir dashboard demonstrativo](dashboard_preview.html). Os valores mostrados são ilustrativos; os resultados reais dependem da validação dos dados e da fonte.
+
+
